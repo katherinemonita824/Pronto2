@@ -1,0 +1,98 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "Scoped Header and Footer",
+  "contentBody" : {
+    "component" : {
+      "attributes" : {
+        "hideThemeFooter" : false,
+        "showThemeFooterAtBottom" : true,
+        "stickyThemeHeader" : false
+      },
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "0rem",
+            "sectionConfig" : "{\"UUID\":\"56e6309d-4203-4932-a6d7-68ea6c32beba\",\"columns\":[{\"UUID\":\"42fb1a69-e0c8-4632-aa58-7b7f0a269246\",\"columnName\":\"Column 1\",\"columnKey\":\"headerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<div class=\"slds-grid slds-grid_align-spread slds-grid_vertical-align-center slds-p-horizontal_medium slds-p-vertical_small\">\n    <!-- Logo Section -->\n    <div class=\"slds-col slds-size_10-of-12 slds-small-size_9-of-12 slds-medium-size_6-of-12\">\n        <a href=\"/home\" class=\"slds-header-logo\">\n            <img src=\"/sfsites/c/resource/prontosite/pronto-site/Pronto_Fresh_Green_Horizontal.png\" alt=\"Pronto Merchant Support\" style=\"max-height: 50px;\">\n        </a>\n    </div>\n\n    <!-- Waffle Icon (hidden on desktop) -->\n    <div class=\"slds-col slds-hide_medium slds-text-align_right\">\n        <button class=\"waffle-button slds-button slds-button_icon slds-button_icon-border-filled slds-m-left_none\">\n            <span class=\"waffle-icon\"></span>\n        </button>\n    </div>\n\n    <!-- Navigation Links (visible on desktop) -->\n    <ul class=\"slds-header-nav slds-show_medium\" id=\"desktop-nav\">\n        <li><a class=\"slds-text-align_center slds-align-middle\" href=\"/dashboard\">Dashboard</a></li>\n        <li><a class=\"slds-text-align_center slds-align-middle\" href=\"/orders\">Order Management</a></li>\n        <li><a class=\"slds-text-align_center slds-align-middle\" href=\"/menu\">Menu Management</a></li>\n        <li><a class=\"slds-text-align_center slds-align-middle\" href=\"/insights\">Business Insights</a></li>\n        <li><a class=\"slds-text-align_center slds-align-middle\" href=\"/help\">Help Center</a></li>\n    </ul>\n</div>\n\n<!-- Mobile Navigation Links -->\n<ul class=\"slds-grid slds-grid_vertical slds-hide\" id=\"mobile-nav\">\n    <li class=\"slds-m-bottom_small\"><a href=\"/dashboard\">Dashboard</a></li>\n    <li class=\"slds-m-bottom_small\"><a href=\"/orders\">Order Management</a></li>\n    <li class=\"slds-m-bottom_small\"><a href=\"/menu\">Menu Management</a></li>\n    <li class=\"slds-m-bottom_small\"><a href=\"/insights\">Business Insights</a></li>\n    <li><a href=\"/help\">Help Center</a></li>\n</ul>"
+              },
+              "definition" : "community_builder:htmlEditor",
+              "id" : "5bd1e22c-3037-4913-9dc3-d5870d38a253",
+              "type" : "component"
+            } ],
+            "id" : "42fb1a69-e0c8-4632-aa58-7b7f0a269246",
+            "name" : "headerSection",
+            "title" : "Theme Header",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "56e6309d-4203-4932-a6d7-68ea6c32beba",
+          "type" : "component"
+        } ],
+        "id" : "5bbaa7e5-10f8-44c2-8306-05fb285e0398",
+        "name" : "header",
+        "title" : "Theme Header",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"eb764aef-1822-483c-8860-ea6b4810c9ec\",\"columns\":[{\"UUID\":\"7e81ef13-3618-4e05-8603-ef801a3a6341\",\"columnName\":\"Column 1\",\"columnKey\":\"footerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<div class=\"slds-footer slds-p-around_medium\">\n    <div class=\"slds-grid slds-wrap slds-grid_align-spread\">\n        <!-- About Pronto Section -->\n        <div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-4 slds-footer-section\">\n            <h4 class=\"slds-footer-title\">About Pronto</h4>\n            <ul class=\"slds-footer-links\">\n                <li><a href=\"#\">Our Story</a></li>\n                <li><a href=\"#\">Join Our Team</a></li>\n                <li><a href=\"#\">Insights & Updates</a></li>\n                <li><a href=\"#\">Media Center</a></li>\n                <li><a href=\"#\">Environmental Goals</a></li>\n            </ul>\n        </div>\n        <!-- Support Section -->\n        <div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-4 slds-footer-section\">\n            <h4 class=\"slds-footer-title\">Support</h4>\n            <ul class=\"slds-footer-links\">\n                <li><a href=\"#\">Track My Order</a></li>\n                <li><a href=\"#\">Help & FAQs</a></li>\n                <li><a href=\"#\">Delivery Information</a></li>\n                <li><a href=\"#\">Contact Support</a></li>\n                <li><a href=\"#\">Accessibility</a></li>\n            </ul>\n        </div>\n        <!-- Partner With Us Section -->\n        <div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-4 slds-footer-section\">\n            <h4 class=\"slds-footer-title\">Partner With Us</h4>\n            <ul class=\"slds-footer-links\">\n                <li><a href=\"#\">Restaurant Sign-Up</a></li>\n                <li><a href=\"#\">Driver Opportunities</a></li>\n                <li><a href=\"#\">Technology Partners</a></li>\n            </ul>\n        </div>\n        <!-- Connect With Us Section -->\n        <div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-4 slds-footer-section\">\n            <h4 class=\"slds-footer-title\">Connect With Us</h4>\n            <ul class=\"slds-grid slds-grid_pull-padded slds-social-icons\">\n                <li class=\"slds-p-horizontal_small\">\n                    <a href=\"#\"><img src=\"/sfsites/c/resource/prontosite/pronto-site/facebook.png\" alt=\"Facebook\"></a>\n                </li>\n                <li class=\"slds-p-horizontal_small\">\n                    <a href=\"#\"><img src=\"/sfsites/c/resource/prontosite/pronto-site/instagram.png\" alt=\"Instagram\"></a>\n                </li>\n                <li class=\"slds-p-horizontal_small\">\n                    <a href=\"#\"><img src=\"/sfsites/c/resource/prontosite/pronto-site/whatsapp.png\" alt=\"Whatsapp\"></a>\n                </li>\n                <li class=\"slds-p-horizontal_small\">\n                    <a href=\"#\"><img src=\"/sfsites/c/resource/prontosite/pronto-site/reddit.png\" alt=\"Reddit\"></a>\n                </li>\n            </ul>\n        </div>\n    </div>\n\n    <!-- Footer Copy -->\n    <div class=\"slds-footer-copy slds-m-top_large\">\n        <p>&copy; 2025 Pronto Delivery Co. All Rights Reserved.</p>\n        <p>4567 Future Avenue, Innovation City, CA 94044 | 1-877-987-6543</p>\n    </div>\n</div>"
+              },
+              "definition" : "community_builder:htmlEditor",
+              "id" : "d038d6fb-cd20-49d9-9a39-45a0b8a1dacb",
+              "type" : "component"
+            } ],
+            "id" : "7e81ef13-3618-4e05-8603-ef801a3a6341",
+            "name" : "footerSection",
+            "title" : "Theme Footer",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "eb764aef-1822-483c-8860-ea6b4810c9ec",
+          "type" : "component"
+        } ],
+        "id" : "26bb6e10-f6f3-46e4-9007-bfbca0ad4d95",
+        "name" : "footer",
+        "title" : "Theme Footer",
+        "type" : "region"
+      } ],
+      "definition" : "community_byo:scopedHeaderAndFooter",
+      "id" : "ddebc553-360f-41cc-940d-847ed802f65f",
+      "type" : "component"
+    }
+  },
+  "urlName" : "scoped-header-and-footer"
+}

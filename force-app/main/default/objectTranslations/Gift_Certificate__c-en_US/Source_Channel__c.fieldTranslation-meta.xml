@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Source Channel --></label>
+    <name>Source_Channel__c</name>
+    <picklistValues>
+        <masterLabel>Agentforce</masterLabel>
+        <translation><!-- Agentforce --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Merchant Portal</masterLabel>
+        <translation><!-- Merchant Portal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mobile App</masterLabel>
+        <translation><!-- Mobile App --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Other</masterLabel>
+        <translation><!-- Other --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Web</masterLabel>
+        <translation><!-- Web --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

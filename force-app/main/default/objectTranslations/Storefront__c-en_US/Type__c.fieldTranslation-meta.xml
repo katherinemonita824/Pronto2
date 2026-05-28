@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type --></label>
+    <name>Type__c</name>
+    <picklistValues>
+        <masterLabel>Bakery</masterLabel>
+        <translation><!-- Bakery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bar/Pub</masterLabel>
+        <translation><!-- Bar/Pub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Café</masterLabel>
+        <translation><!-- Café --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Convenience Store</masterLabel>
+        <translation><!-- Convenience Store --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dessert Shop</masterLabel>
+        <translation><!-- Dessert Shop --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Food Truck</masterLabel>
+        <translation><!-- Food Truck --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Grocery Store</masterLabel>
+        <translation><!-- Grocery Store --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Juice Bar/Smoothie Shop</masterLabel>
+        <translation><!-- Juice Bar/Smoothie Shop --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Restaurant</masterLabel>
+        <translation><!-- Restaurant --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

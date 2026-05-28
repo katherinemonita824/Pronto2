@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Account &amp; Profile</fullName>
+        <default>false</default>
+        <label>Account &amp; Profile</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Customer Order Issue</fullName>
+        <default>true</default>
+        <label>Customer Order Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Delivery &amp; Driver Issue</fullName>
+        <default>false</default>
+        <label>Delivery &amp; Driver Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Feedback &amp; Reviews</fullName>
+        <default>false</default>
+        <label>Feedback &amp; Reviews</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Merchant Operations</fullName>
+        <default>false</default>
+        <label>Merchant Operations</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Platform / Technical Issue</fullName>
+        <default>false</default>
+        <label>Platform / Technical Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Refund / Compensation</fullName>
+        <default>false</default>
+        <label>Refund / Compensation</label>
+    </standardValue>
+</StandardValueSet>

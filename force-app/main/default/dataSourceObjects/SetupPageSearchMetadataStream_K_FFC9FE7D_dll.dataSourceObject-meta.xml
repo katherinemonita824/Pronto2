@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataSourceObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <dataSource>SetupPageSearchMetadataConnector_K7M3X_45af88cd_b87f_4b56_9fce_30e57f1c7f47</dataSource>
+    <externalRecordIdentifier>SetupPageSearchMetadataStream_K7M3X_SetupPageSearchMetadata_FFC9FE7D</externalRecordIdentifier>
+    <masterLabel>SetupPageSearchMetadataStream_K7M3X_SetupPageSearchMetadata_FFC9FE7D</masterLabel>
+    <storageType>LOCAL</storageType>
+    <templateVersion>1</templateVersion>
+</DataSourceObject>

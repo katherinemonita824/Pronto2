@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Restaurant Group</fullName>
+        <default>false</default>
+        <label>Restaurant Group</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Food Chain</fullName>
+        <default>false</default>
+        <label>Food Chain</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Franchise Owner</fullName>
+        <default>false</default>
+        <label>Franchise Owner</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Independent Vendor</fullName>
+        <default>false</default>
+        <label>Independent Vendor</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Ghost Kitchen</fullName>
+        <default>false</default>
+        <label>Ghost Kitchen</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Food Truck</fullName>
+        <default>false</default>
+        <label>Food Truck</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Caterer</fullName>
+        <default>false</default>
+        <label>Caterer</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Convenience Store</fullName>
+        <default>false</default>
+        <label>Convenience Store</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Grocery Store</fullName>
+        <default>false</default>
+        <label>Grocery Store</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Corporate Client</fullName>
+        <default>false</default>
+        <label>Corporate Client</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Supplier</fullName>
+        <default>false</default>
+        <label>Supplier</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Distributor</fullName>
+        <default>false</default>
+        <label>Distributor</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Customer Account</fullName>
+        <default>false</default>
+        <label>Customer Account</label>
+    </standardValue>
+</StandardValueSet>

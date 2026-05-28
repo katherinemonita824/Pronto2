@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Cuisine --></label>
+    <name>Cuisine__c</name>
+    <picklistValues>
+        <masterLabel>American</masterLabel>
+        <translation><!-- American --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Asian Fusion</masterLabel>
+        <translation><!-- Asian Fusion --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>BBQ</masterLabel>
+        <translation><!-- BBQ --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bagels</masterLabel>
+        <translation><!-- Bagels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bakery</masterLabel>
+        <translation><!-- Bakery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Barbecue</masterLabel>
+        <translation><!-- Barbecue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bento</masterLabel>
+        <translation><!-- Bento --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Boba Tea</masterLabel>
+        <translation><!-- Boba Tea --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Breakfast and Brunch</masterLabel>
+        <translation><!-- Breakfast and Brunch --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Bubble Tea</masterLabel>
+        <translation><!-- Bubble Tea --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Burgers</masterLabel>
+        <translation><!-- Burgers --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cajun</masterLabel>
+        <translation><!-- Cajun --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Calzones</masterLabel>
+        <translation><!-- Calzones --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Caribbean</masterLabel>
+        <translation><!-- Caribbean --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cheesesteaks</masterLabel>
+        <translation><!-- Cheesesteaks --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chicken</masterLabel>
+        <translation><!-- Chicken --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Chinese</masterLabel>
+        <translation><!-- Chinese --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Coffee and Tea</masterLabel>
+        <translation><!-- Coffee and Tea --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Comfort Food</masterLabel>
+        <translation><!-- Comfort Food --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Crepes</masterLabel>
+        <translation><!-- Crepes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Cuban</masterLabel>
+        <translation><!-- Cuban --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Deli</masterLabel>
+        <translation><!-- Deli --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Desserts</masterLabel>
+        <translation><!-- Desserts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Dim Sum</masterLabel>
+        <translation><!-- Dim Sum --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Diner</masterLabel>
+        <translation><!-- Diner --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Donuts</masterLabel>
+        <translation><!-- Donuts --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Empanadas</masterLabel>
+        <translation><!-- Empanadas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Falafel</masterLabel>
+        <translation><!-- Falafel --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fast Food</masterLabel>
+        <translation><!-- Fast Food --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fish and Chips</masterLabel>
+        <translation><!-- Fish and Chips --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fondue</masterLabel>
+        <translation><!-- Fondue --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>French</masterLabel>
+        <translation><!-- French --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>French Fries</masterLabel>
+        <translation><!-- French Fries --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Fried Chicken</masterLabel>
+        <translation><!-- Fried Chicken --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Frozen Yogurt</masterLabel>
+        <translation><!-- Frozen Yogurt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gastropub</masterLabel>
+        <translation><!-- Gastropub --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gelato</masterLabel>
+        <translation><!-- Gelato --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gluten-Free</masterLabel>
+        <translation><!-- Gluten-Free --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gourmet</masterLabel>
+        <translation><!-- Gourmet --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Greek</masterLabel>
+        <translation><!-- Greek --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Gyro</masterLabel>
+        <translation><!-- Gyro --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Halal</masterLabel>
+        <translation><!-- Halal --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hawaiian</masterLabel>
+        <translation><!-- Hawaiian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Healthy</masterLabel>
+        <translation><!-- Healthy --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Hot Dogs</masterLabel>
+        <translation><!-- Hot Dogs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ice Cream and Frozen Yogurt</masterLabel>
+        <translation><!-- Ice Cream and Frozen Yogurt --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Indian</masterLabel>
+        <translation><!-- Indian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Irish</masterLabel>
+        <translation><!-- Irish --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Italian</masterLabel>
+        <translation><!-- Italian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Jamaican</masterLabel>
+        <translation><!-- Jamaican --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Japanese</masterLabel>
+        <translation><!-- Japanese --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Juice and Smoothies</masterLabel>
+        <translation><!-- Juice and Smoothies --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Kebabs</masterLabel>
+        <translation><!-- Kebabs --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Korean</masterLabel>
+        <translation><!-- Korean --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Latin American</masterLabel>
+        <translation><!-- Latin American --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Lebanese</masterLabel>
+        <translation><!-- Lebanese --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mac and Cheese</masterLabel>
+        <translation><!-- Mac and Cheese --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Malaysian</masterLabel>
+        <translation><!-- Malaysian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mediterranean</masterLabel>
+        <translation><!-- Mediterranean --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Mexican</masterLabel>
+        <translation><!-- Mexican --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Middle Eastern</masterLabel>
+        <translation><!-- Middle Eastern --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Noodles</masterLabel>
+        <translation><!-- Noodles --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pakistani</masterLabel>
+        <translation><!-- Pakistani --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pancakes</masterLabel>
+        <translation><!-- Pancakes --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pasta</masterLabel>
+        <translation><!-- Pasta --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Peruvian</masterLabel>
+        <translation><!-- Peruvian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pizza</masterLabel>
+        <translation><!-- Pizza --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Poke</masterLabel>
+        <translation><!-- Poke --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Polish</masterLabel>
+        <translation><!-- Polish --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Portuguese</masterLabel>
+        <translation><!-- Portuguese --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Pretzels</masterLabel>
+        <translation><!-- Pretzels --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ramen</masterLabel>
+        <translation><!-- Ramen --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Russian</masterLabel>
+        <translation><!-- Russian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Salads</masterLabel>
+        <translation><!-- Salads --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sandwiches</masterLabel>
+        <translation><!-- Sandwiches --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Scandinavian</masterLabel>
+        <translation><!-- Scandinavian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Seafood</masterLabel>
+        <translation><!-- Seafood --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Shawarma</masterLabel>
+        <translation><!-- Shawarma --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Soul Food</masterLabel>
+        <translation><!-- Soul Food --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Soup</masterLabel>
+        <translation><!-- Soup --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>South African</masterLabel>
+        <translation><!-- South African --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Southern</masterLabel>
+        <translation><!-- Southern --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Spanish</masterLabel>
+        <translation><!-- Spanish --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Steakhouse</masterLabel>
+        <translation><!-- Steakhouse --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Street Food</masterLabel>
+        <translation><!-- Street Food --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Sushi</masterLabel>
+        <translation><!-- Sushi --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tacos</masterLabel>
+        <translation><!-- Tacos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tandoori</masterLabel>
+        <translation><!-- Tandoori --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tapas</masterLabel>
+        <translation><!-- Tapas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tea Room</masterLabel>
+        <translation><!-- Tea Room --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tex-Mex</masterLabel>
+        <translation><!-- Tex-Mex --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Thai</masterLabel>
+        <translation><!-- Thai --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Tortas</masterLabel>
+        <translation><!-- Tortas --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Turkish</masterLabel>
+        <translation><!-- Turkish --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Ukrainian</masterLabel>
+        <translation><!-- Ukrainian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vegan</masterLabel>
+        <translation><!-- Vegan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vegetarian</masterLabel>
+        <translation><!-- Vegetarian --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Venezuelan</masterLabel>
+        <translation><!-- Venezuelan --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Vietnamese</masterLabel>
+        <translation><!-- Vietnamese --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Waffles</masterLabel>
+        <translation><!-- Waffles --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wings</masterLabel>
+        <translation><!-- Wings --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Wraps</masterLabel>
+        <translation><!-- Wraps --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

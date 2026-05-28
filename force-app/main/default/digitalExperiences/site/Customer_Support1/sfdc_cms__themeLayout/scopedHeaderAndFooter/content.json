@@ -1,0 +1,98 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "Scoped Header and Footer",
+  "contentBody" : {
+    "component" : {
+      "attributes" : {
+        "hideThemeFooter" : false,
+        "showThemeFooterAtBottom" : true,
+        "stickyThemeHeader" : false
+      },
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"c77c2d7a-899e-435a-8c6a-b38091437149\",\"columns\":[{\"UUID\":\"ee99b645-e708-41e9-91e6-0a7869402efc\",\"columnName\":\"Column 1\",\"columnKey\":\"headerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<div class=\"customer-header\">\n    <!-- Logo Section -->\n    <div class=\"customer-header__logo\">\n        <img src=\"/sfsites/c/resource/prontosite/pronto-site/Pronto_Fast_Orange_Horizontal.png\" alt=\"Pronto Logo\">\n    </div>\n    <!-- Navigation and Button Section -->\n    <div class=\"customer-header__right\">\n        <div class=\"customer-header__nav\">\n            <a href=\"/faqs\" class=\"customer-header__nav-item\">FAQs</a>\n            <a href=\"/order-issues\" class=\"customer-header__nav-item\">Order Issues</a>\n            <a href=\"/contact-support\" class=\"customer-header__nav-item\">Contact Support</a>\n        </div>\n        <a href=\"/track-order\" class=\"customer-header__button\">Track My Order</a>\n    </div>\n</div>"
+              },
+              "definition" : "community_builder:htmlEditor",
+              "id" : "4d3c3d73-d1b9-491f-a557-f065c370e9a6",
+              "type" : "component"
+            } ],
+            "id" : "ee99b645-e708-41e9-91e6-0a7869402efc",
+            "name" : "headerSection",
+            "title" : "Theme Header",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "c77c2d7a-899e-435a-8c6a-b38091437149",
+          "type" : "component"
+        } ],
+        "id" : "ffc95a0d-4b9f-4e55-896a-47677e808683",
+        "name" : "header",
+        "title" : "Theme Header",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"31f83de4-d2cc-414b-a2db-a9fbb3caea06\",\"columns\":[{\"UUID\":\"468f772b-da7d-4854-a108-2fc2aea3edf4\",\"columnName\":\"Column 1\",\"columnKey\":\"footerSection\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<div class=\"slds-footer slds-p-around_medium\">\n    <div class=\"slds-grid slds-wrap slds-grid_align-spread\">\n        <!-- About Pronto Section -->\n        <div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-4 slds-footer-section\">\n            <h4 class=\"slds-footer-title\">About Pronto</h4>\n            <ul class=\"slds-footer-links\">\n                <li><a href=\"#\">Our Story</a></li>\n                <li><a href=\"#\">Join Our Team</a></li>\n                <li><a href=\"#\">Insights & Updates</a></li>\n                <li><a href=\"#\">Media Center</a></li>\n                <li><a href=\"#\">Environmental Goals</a></li>\n            </ul>\n        </div>\n        <!-- Support Section -->\n        <div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-4 slds-footer-section\">\n            <h4 class=\"slds-footer-title\">Support</h4>\n            <ul class=\"slds-footer-links\">\n                <li><a href=\"#\">Track My Order</a></li>\n                <li><a href=\"#\">Help & FAQs</a></li>\n                <li><a href=\"#\">Delivery Information</a></li>\n                <li><a href=\"#\">Contact Support</a></li>\n                <li><a href=\"#\">Accessibility</a></li>\n            </ul>\n        </div>\n        <!-- Partner With Us Section -->\n        <div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-4 slds-footer-section\">\n            <h4 class=\"slds-footer-title\">Partner With Us</h4>\n            <ul class=\"slds-footer-links\">\n                <li><a href=\"#\">Restaurant Sign-Up</a></li>\n                <li><a href=\"#\">Driver Opportunities</a></li>\n                <li><a href=\"#\">Technology Partners</a></li>\n            </ul>\n        </div>\n        <!-- Connect With Us Section -->\n        <div class=\"slds-col slds-size_1-of-1 slds-medium-size_1-of-4 slds-footer-section\">\n            <h4 class=\"slds-footer-title\">Connect With Us</h4>\n            <ul class=\"slds-grid slds-grid_pull-padded slds-social-icons\">\n                <li class=\"slds-p-horizontal_small\">\n                    <a href=\"#\"><img src=\"/sfsites/c/resource/prontosite/pronto-site/facebook.png\" alt=\"Facebook\"></a>\n                </li>\n                <li class=\"slds-p-horizontal_small\">\n                    <a href=\"#\"><img src=\"/sfsites/c/resource/prontosite/pronto-site/instagram.png\" alt=\"Instagram\"></a>\n                </li>\n                <li class=\"slds-p-horizontal_small\">\n                    <a href=\"#\"><img src=\"/sfsites/c/resource/prontosite/pronto-site/whatsapp.png\" alt=\"Whatsapp\"></a>\n                </li>\n                <li class=\"slds-p-horizontal_small\">\n                    <a href=\"#\"><img src=\"/sfsites/c/resource/prontosite/pronto-site/reddit.png\" alt=\"Reddit\"></a>\n                </li>\n            </ul>\n        </div>\n    </div>\n\n    <!-- Footer Copy -->\n    <div class=\"slds-footer-copy slds-m-top_large\">\n        <p>&copy; 2025 Pronto Delivery Co. All Rights Reserved.</p>\n        <p>4567 Future Avenue, Innovation City, CA 94044 | 1-877-987-6543</p>\n    </div>\n</div>"
+              },
+              "definition" : "community_builder:htmlEditor",
+              "id" : "05265925-11ba-45e4-90d6-efaf4115e7e1",
+              "type" : "component"
+            } ],
+            "id" : "468f772b-da7d-4854-a108-2fc2aea3edf4",
+            "name" : "footerSection",
+            "title" : "Theme Footer",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "31f83de4-d2cc-414b-a2db-a9fbb3caea06",
+          "type" : "component"
+        } ],
+        "id" : "5d7876d5-55de-40b6-8559-277b1b7770ae",
+        "name" : "footer",
+        "title" : "Theme Footer",
+        "type" : "region"
+      } ],
+      "definition" : "community_byo:scopedHeaderAndFooter",
+      "id" : "dc0f863f-778a-488b-8287-d9a3bb4904a5",
+      "type" : "component"
+    }
+  },
+  "urlName" : "scoped-header-and-footer"
+}

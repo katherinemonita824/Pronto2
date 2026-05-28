@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>The Merchant Support Agent is dedicated to ensuring seamless operations for Pronto&apos;s restaurant and merchant partners. This agent assists with menu updates, performance insights, logistical resolutions, and account management to foster strong and productive partnerships. With intelligent automation and real-time support, the agent helps merchants stay focused on delivering excellent customer experiences</description>
+    <genAiFunctions>
+        <genAiFunctionName>AnswerQuestionsWithKnowledge_16jKj000000Xizb</genAiFunctionName>
+    </genAiFunctions>
+    <genAiPlugins>
+        <genAiPluginName>Customer_Identification_16jKj000000Xizb</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>Menu_Management_16jKj000000Xizb</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>Pricing_Management_16jKj000000Xizb</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>Promotions_Management_16jKj000000Xizb</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>Reviews_Management_16jKj000000Xizb</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>Storefront_Management_16jKj000000Xizb</genAiPluginName>
+    </genAiPlugins>
+    <genAiPlugins>
+        <genAiPluginName>View_and_Update_Contact_Details_16jKj000000Xizb</genAiPluginName>
+    </genAiPlugins>
+    <masterLabel>Merchant Support Agent</masterLabel>
+    <plannerSurfaces>
+        <adaptiveResponseAllowed>true</adaptiveResponseAllowed>
+        <callRecordingAllowed>false</callRecordingAllowed>
+        <surface>SurfaceAction__Messaging</surface>
+        <surfaceType>Messaging</surfaceType>
+    </plannerSurfaces>
+    <plannerType>AiCopilot__ReAct</plannerType>
+</GenAiPlannerBundle>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Type --></label>
+    <name>Type__c</name>
+    <picklistValues>
+        <masterLabel>Loyalty Reward</masterLabel>
+        <translation><!-- Loyalty Reward --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Promotion / Marketing</masterLabel>
+        <translation><!-- Promotion / Marketing --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Purchased</masterLabel>
+        <translation><!-- Purchased --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Recovery / Service Recovery</masterLabel>
+        <translation><!-- Recovery / Service Recovery --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Referral Bonus</masterLabel>
+        <translation><!-- Referral Bonus --></translation>
+    </picklistValues>
+</CustomFieldTranslation>
